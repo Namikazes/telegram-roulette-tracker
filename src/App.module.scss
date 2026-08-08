@@ -1,0 +1,52 @@
+.app {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.page {
+  padding: 16px 14px 88px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.resetBtn {
+  background: none;
+  border: 1px solid #3a3d42;
+  color: #b8bcc4;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+
+  &:active {
+    background: #1a1c20;
+  }
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sectionTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: #8a8f98;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: 0;
+}

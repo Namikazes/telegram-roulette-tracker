@@ -1,0 +1,76 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.empty {
+  color: #8a8f98;
+  font-size: 14px;
+  text-align: center;
+  padding: 16px 0;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #1a1c20;
+}
+
+.top {
+  background: #24321f;
+  border: 1px solid #3a5a2c;
+}
+
+.swatch {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.red {
+  background: #d0333e;
+}
+
+.black {
+  background: #26282c;
+  border: 1px solid #3a3d42;
+}
+
+.green {
+  background: #2f9e57;
+}
+
+.label {
+  width: 66px;
+  flex-shrink: 0;
+  font-size: 13px;
+  color: #d6d9de;
+}
+
+.barTrack {
+  flex: 1;
+  height: 8px;
+  border-radius: 4px;
+  background: #2a2d33;
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  background: linear-gradient(90deg, #4f8cff, #7ea8ff);
+  border-radius: 4px;
+}
+
+.percent {
+  min-width: 52px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  font-size: 13px;
+  color: #d6d9de;
+}
